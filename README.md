@@ -1,5 +1,10 @@
 # Whisper Song Translation Workflow
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/downloads/)
+[![CI](https://github.com/yourusername/whisper_song_translation_workflow/actions/workflows/python-app.yml/badge.svg)](https://github.com/yourusername/whisper_song_translation_workflow/actions)
+[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+
 A macOS-friendly audio transcription pipeline for processing songs using OpenAI's Whisper model with faster-whisper implementation.
 
 ## Disclaimer
@@ -179,3 +184,26 @@ ffmpeg -f avfoundation -list_devices true -i ""
 - **Loudness**: Reports LUFS without applying gain to prevent clipping
 - **Transcription**: Uses VAD filtering for improved accuracy
 - **Metadata**: Tracks all parameters for reproducible results
+
+## Contributing
+
+We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Acknowledgments
+
+- [OpenAI Whisper](https://github.com/openai/whisper) for the original model
+- [faster-whisper](https://github.com/guillaumekln/faster-whisper) for the optimized implementation
+- [CTranslate2](https://github.com/OpenNMT/CTranslate2) for efficient inference
+- [FFmpeg](https://ffmpeg.org/) for audio processing capabilities
+
+## Support
+
+If you encounter any issues or have questions, please [open an issue](https://github.com/yourusername/whisper_song_translation_workflow/issues).
+
+---
+
+Made with ♥ for the audio transcription community
