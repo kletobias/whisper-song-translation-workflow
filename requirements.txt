@@ -1,0 +1,9 @@
+# External system dependency (not pip): ffmpeg must be installed separately
+# macOS: brew install ffmpeg
+
+faster-whisper==1.2.0
+ctranslate2==4.6.0
+huggingface-hub==0.34.1
+tokenizers==0.21.4
+tqdm==4.67.1
+av==15.0.0
