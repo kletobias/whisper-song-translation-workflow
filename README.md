@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/downloads/)
-[![CI](https://github.com/yourusername/whisper_song_translation_workflow/actions/workflows/python-app.yml/badge.svg)](https://github.com/yourusername/whisper_song_translation_workflow/actions)
+[![CI](https://github.com/kletobias/whisper-song-translation-workflow/actions/workflows/python-app.yml/badge.svg)](https://github.com/kletobias/whisper-song-translation-workflow/actions)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
 A macOS-friendly audio transcription pipeline for processing songs using OpenAI's Whisper model with faster-whisper implementation.
@@ -46,8 +46,8 @@ ffmpeg -version
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd whisper_song_translation_workflow
+git clone https://github.com/kletobias/whisper-song-translation-workflow.git
+cd whisper-song-translation-workflow
 ```
 
 2. Create a virtual environment:
@@ -202,7 +202,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-If you encounter any issues or have questions, please [open an issue](https://github.com/yourusername/whisper_song_translation_workflow/issues).
+If you encounter any issues or have questions, please [open an issue](https://github.com/kletobias/whisper-song-translation-workflow/issues).
 
 ---
 

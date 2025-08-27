@@ -43,5 +43,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Mono and stereo audio support
 - Beam search decoding with configurable beam size
 
-[Unreleased]: https://github.com/yourusername/whisper_song_translation_workflow/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/yourusername/whisper_song_translation_workflow/releases/tag/v1.0.0
+[Unreleased]: https://github.com/kletobias/whisper-song-translation-workflow/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/kletobias/whisper-song-translation-workflow/releases/tag/v1.0.0

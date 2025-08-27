@@ -6,7 +6,7 @@ Thank you for your interest in contributing to this project! We welcome contribu
 
 ### Reporting Issues
 
-1. Check if the issue already exists in the [Issues](https://github.com/yourusername/whisper_song_translation_workflow/issues) section
+1. Check if the issue already exists in the [Issues](https://github.com/kletobias/whisper-song-translation-workflow/issues) section
 2. If not, create a new issue with:
    - Clear description of the problem
    - Steps to reproduce
@@ -39,8 +39,8 @@ Thank you for your interest in contributing to this project! We welcome contribu
 
 1. Clone your fork:
    ```bash
-   git clone https://github.com/yourusername/whisper_song_translation_workflow.git
-   cd whisper_song_translation_workflow
+   git clone https://github.com/kletobias/whisper-song-translation-workflow.git
+   cd whisper-song-translation-workflow
    ```
 
 2. Create virtual environment:
